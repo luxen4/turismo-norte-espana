@@ -30,7 +30,7 @@ $canonical = 'https://www.tudominio.com/cantabria/santander/lugares-interes/play
 <nav class="navbar" id="navbar">
     <div class="nav-inner">
 
-        <a href="/turismo-norte-espana" class="logo">
+        <a href="/turismo-norte-espana/playas-cantabrico/" class="logo">
             PLAYAS <span>DEL CANTÁBRICO</span>
         </a>
 

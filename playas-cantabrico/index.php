@@ -49,7 +49,7 @@ $regions = [
                 'name' => 'Playa de Langre',
                 'description' => 'Un espectacular arenal protegido por altos acantilados y un entorno natural impresionante.',
                 'tag' => 'Paisaje salvaje',
-                'localidad' => 'langre',
+                'localidad' => 'ribamontan-al-mar',
                 'archivo' => 'playa-de-langre'
             ],
 
@@ -1204,14 +1204,18 @@ unset($region);
             <div class="video-card">
 
                 <div class="video-frame">
-                    <iframe
-                        src="https://www.youtube-nocookie.com/embed/0ZvtKu0XBMg?rel=0"
-                        title="Vídeo de playas del Cantábrico"
-                        loading="lazy"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        allowfullscreen>
-                    </iframe>
+
+<div class="video-container">
+    <iframe
+        src="https://www.youtube.com/embed/xebNv6Cz-EE"
+        title="Las 8 PLAYAS más BONITAS de CANTABRIA"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
                 </div>
 
                 <div class="video-caption">
@@ -1259,18 +1263,26 @@ unset($region);
 
         </div>
 
-        <div class="intro-highlight">
+<div class="intro-highlight">
 
-            <div class="highlight-icon" aria-hidden="true">🌊</div>
+    <div class="highlight-icon" aria-hidden="true">🌊</div>
 
-            <strong>Tu próxima escapada empieza aquí</strong>
+    <strong>Tu próxima escapada empieza aquí</strong>
 
-            <span>
-                Cuatro territorios, cientos de paisajes y muchas playas
-                por descubrir a lo largo de la costa atlántica.
-            </span>
+    <span>
+        ¿Te imaginas despertar frente al mar, pasear por una playa
+        de arena fina o contemplar un atardecer entre acantilados?
+        La costa del Cantábrico y el Atlántico te esperan con
+        rincones únicos, pueblos con encanto y experiencias para
+        recordar.
+    </span>
 
-        </div>
+    <span>
+        Encuentra tu próxima playa favorita, prepara la maleta
+        y déjate llevar por la belleza del norte.
+    </span>
+
+</div>
 
     </section>
 
@@ -1397,14 +1409,40 @@ unset($region);
 
             <?php if ($index === 0): ?>
 
-                <!-- ESPACIO PUBLICITARIO -->
-                <div class="ad-card reveal">
+                <?php /*<!-- ESPACIO PUBLICITARIO -->
+                <div class="ad-card reveal"> */ ?>
 
-                    <span>Espacio publicitario</span>
+                    <?php /* <span>Espacio publicitario</span> */ ?>
 
-                    <div id="adcash-zone" style="width:100%;"></div>
+                    <div id="adcash-zone" style="width:100%;">
 
-                </div>
+
+                        <!-- GETYOURGUIDE -->
+                        <div class="gyg-container">
+
+                            <div class="gyg-heading">
+                                <span>✈️ DESCUBRE EXPERIENCIAS</span>
+
+                                <h2>Qué hacer en el norte</h2>
+
+                                <p>
+                                    Encuentra excursiones, visitas y actividades
+                                    para completar tu viaje.
+                                </p>
+                            </div>
+
+                            <div
+                                data-gyg-widget="auto"
+                                data-gyg-partner-id="VW16GKQ">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    
+
+                <?php /*</div> */ ?>
 
             <?php endif; ?>
 

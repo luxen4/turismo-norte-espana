@@ -891,7 +891,7 @@ p { color: var(--muted); }
 
 <header class="site-header">
     <div class="container nav">
-        <a class="brand" href="/">Playas del <span>Cantábrico</span></a>
+        <a class="brand" href="/turismo-norte-espana/playas-cantabrico/">Playas del <span>Cantábrico</span></a>
         <nav class="nav-links" aria-label="Navegación principal">
             <a href="#descubre">La playa</a>
             <a href="#mareas">Mareas</a>
