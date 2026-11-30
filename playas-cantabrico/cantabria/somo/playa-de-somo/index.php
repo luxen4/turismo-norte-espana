@@ -44,9 +44,19 @@ $canonical = 'https://www.tudominio.com/cantabria/somo/lugares-interes/playa-de-
 
     </div>
 </nav>
-
+<?php
+$heroImage = "./img/hero-somo.jpg";
+$heroImageAlt = "Playa de Somo, Cantabria";
+?>
 <!-- PORTADA -->
 <header class="hero">
+
+    <img
+        src="<?= $heroImage ?>"
+        alt="<?= htmlspecialchars($heroImageAlt, ENT_QUOTES, 'UTF-8'); ?>"
+        class="hero-background"
+        fetchpriority="high"
+    >
 
     <div class="hero-content">
 
@@ -87,6 +97,7 @@ $canonical = 'https://www.tudominio.com/cantabria/somo/lugares-interes/playa-de-
     </div>
 
 </header>
+
 
 <!-- INTRODUCCIÓN -->
 <section class="intro" id="descubre">

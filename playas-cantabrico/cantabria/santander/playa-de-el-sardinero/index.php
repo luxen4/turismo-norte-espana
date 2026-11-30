@@ -45,48 +45,56 @@ $canonical = 'https://www.tudominio.com/cantabria/santander/lugares-interes/play
     </div>
 </nav>
 
-<!-- HERO -->
+<!-- PORTADA -->
 <header class="hero">
+
+    <img
+        src="./img/hero-somo.jpg"
+        alt="Playa de Somo, Cantabria"
+        class="hero-background"
+        fetchpriority="high"
+    >
 
     <div class="hero-content">
 
-        <div class="hero-kicker">
-            <span>✦</span>
-            SANTANDER · CANTABRIA
+        <div class="hero-label">
+            ✦ SOMO · RIBAMONTÁN AL MAR · CANTABRIA
         </div>
 
         <h1>
-            El Sardinero.<br>
-            <span>Un mar de sensaciones.</span>
+            Somo.<br>
+            <span>Donde nace el mar.</span>
         </h1>
 
         <p class="hero-description">
-            Arena dorada, horizonte infinito y el encanto de Santander.
-            Descubre uno de los rincones más especiales de la costa cantábrica.
+            Kilómetros de arena dorada, olas que invitan a surfear
+            y paisajes que enamoran. Descubre uno de los destinos
+            más especiales de la costa de Cantabria.
         </p>
 
         <div class="hero-actions">
             <a href="#descubre" class="button button-primary">
-                Descubrir la playa ↓
+                Descubrir Somo ↓
             </a>
 
-            <a href="#experiencias" class="button button-outline">
-                Explorar experiencias
+            <a href="#surf" class="button button-outline">
+                Explorar el surf
             </a>
         </div>
 
     </div>
 
     <div class="hero-bottom">
-        <span>43°28' N · Santander</span>
+        <span>43°27' N · COSTA DE TRASMIERA</span>
 
-        <div class="scroll-indicator">
+        <div class="scroll-label">
             DESLIZA PARA DESCUBRIR
             <span class="scroll-line"></span>
         </div>
     </div>
 
 </header>
+
 
 <!-- INTRODUCCIÓN -->
 <section class="intro" id="descubre">
