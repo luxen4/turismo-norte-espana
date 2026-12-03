@@ -3,6 +3,7 @@
 $pageTitle = 'Playa del Sardinero, Santander | Guía para descubrirla';
 $pageDescription = 'Descubre la Playa del Sardinero en Santander: sus playas, paseo marítimo, rincones especiales y experiencias para disfrutar del Cantábrico.';
 $canonical = 'https://www.tudominio.com/cantabria/santander/lugares-interes/playa-de-el-sardinero/';
+define('HTML_BLOQUES', $_SERVER['DOCUMENT_ROOT'] . '/turismo-norte-espana/playas-cantabrico/html-bloques');
 ?>
 
 <!DOCTYPE html>
@@ -437,24 +438,7 @@ $canonical = 'https://www.tudominio.com/cantabria/santander/lugares-interes/play
     <div id="adcash-zone" style="width:100%;"></div>
 </div>
 
-<!-- FOOTER -->
-<footer>
-    <div class="container footer-inner">
-
-        <a href="/turismo-norte-espana" class="logo">
-            PLAYAS <span>DEL CANTÁBRICO</span>
-        </a>
-
-        <p>
-            © <?= date('Y'); ?> Playas del Cantábrico · Turismo Norte de España
-        </p>
-
-        <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'}); return false;">
-            Volver arriba ↑
-        </a>
-
-    </div>
-</footer>
+<?php require_once HTML_BLOQUES . '/footer.inc'; ?>
 
 <script src="./../../../script-playa.js"></script>
 

@@ -3,6 +3,9 @@
 $pageTitle = 'Playa de Somo (Cantabria) | Surf, naturaleza y mar';
 $pageDescription = 'Descubre la Playa de Somo, en Ribamontán al Mar. Surf, arena dorada, dunas, paseos junto al mar y el impresionante paisaje de la bahía de Santander.';
 $canonical = 'https://www.tudominio.com/cantabria/somo/lugares-interes/playa-de-somo/';
+
+define('HTML_BLOQUES', $_SERVER['DOCUMENT_ROOT'] . '/turismo-norte-espana/playas-cantabrico/html-bloques');
+
 ?>
 
 <!DOCTYPE html>
@@ -22,6 +25,11 @@ $canonical = 'https://www.tudominio.com/cantabria/somo/lugares-interes/playa-de-
 
 
 <link rel="stylesheet" href="./../../../styles-playa.css">
+
+<script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js"></script>
+
+<?php require_once $_SERVER['DOCUMENT_ROOT'] . '/turismo-norte-espana/playas-cantabrico/cantabria/somo/playa-de-somo/html-bloques/schemas-head.php'; ?>
+
 </head>
 
 <body>
@@ -135,7 +143,7 @@ $heroImageAlt = "Playa de Somo, Cantabria";
         <div class="intro-image reveal">
 
             <img
-                src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1100&q=85"
+                src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Playa_de_Somo.jpg?utm_source=it.wikipedia.org&utm_campaign=index&utm_content=original"
                 alt="Olas y paisaje de una playa del Cantábrico"
                 loading="lazy"
             >
@@ -219,7 +227,7 @@ $heroImageAlt = "Playa de Somo, Cantabria";
             <article class="experience-card reveal">
 
                 <img
-                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=850&q=85"
+                    src="https://laposadadesomo.com/wp-content/uploads/2014/05/aerea-somo1-scaled-1.jpg"
                     alt="Arena y agua del mar"
                     loading="lazy"
                 >
@@ -235,7 +243,7 @@ $heroImageAlt = "Playa de Somo, Cantabria";
             <article class="experience-card reveal">
 
                 <img
-                    src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=850&q=85"
+                    src="https://images.trvl-media.com/place/6123182/ebe764cc-507a-47d8-8653-88d139d6fca3.jpg"
                     alt="Naturaleza y paisaje"
                     loading="lazy"
                 >
@@ -298,7 +306,7 @@ $heroImageAlt = "Playa de Somo, Cantabria";
         <div class="nature-image reveal">
 
             <img
-                src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=1100&q=85"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnAa2pLsxLPXKTRQ5dK_-qF0_xRhwGRsjb82uXLGDRtKZDjwdOz2vUjOiU&s=10"
                 alt="Paisaje natural de costa y vegetación"
                 loading="lazy"
             >
@@ -422,7 +430,7 @@ $heroImageAlt = "Playa de Somo, Cantabria";
 
             <div class="gallery-item reveal">
                 <img
-                    src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1100&q=85"
+                    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Playa_de_Somo.jpg/1280px-Playa_de_Somo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
                     alt="Mar y olas"
                     loading="lazy"
                 >
@@ -438,7 +446,7 @@ $heroImageAlt = "Playa de Somo, Cantabria";
 
             <div class="gallery-item reveal">
                 <img
-                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=85"
+                    src="https://www.turicantabria.com/wp-content/uploads/2016/03/playa-de-somo.jpg.webp"
                     alt="Playa de arena"
                     loading="lazy"
                 >
@@ -446,7 +454,7 @@ $heroImageAlt = "Playa de Somo, Cantabria";
 
             <div class="gallery-item reveal">
                 <img
-                    src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=800&q=85"
+                    src="https://www.somosurfskatehostel.com/wp-content/uploads/2019/01/IMAGEN-ENTORNO3.jpg"
                     alt="Naturaleza"
                     loading="lazy"
                 >
@@ -454,7 +462,7 @@ $heroImageAlt = "Playa de Somo, Cantabria";
 
             <div class="gallery-item reveal">
                 <img
-                    src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=85"
+                    src="https://www.somosurfskatehostel.com/wp-content/uploads/2019/01/IMAGEN-ENTORNO2-1024x683.jpg"
                     alt="Paisaje costero"
                     loading="lazy"
                 >
@@ -554,26 +562,7 @@ $heroImageAlt = "Playa de Somo, Cantabria";
     <div id="adcash-zone" style="width:100%;"></div>
 </div>
 
-<!-- FOOTER -->
-<footer>
-
-    <div class="container footer-inner">
-
-        <a href="/turismo-norte-espana/playas-cantabrico/" class="logo">
-            PLAYAS <span>DEL CANTÁBRICO</span>
-        </a>
-
-        <p>
-            © <?= date('Y'); ?> Playas del Cantábrico · Turismo Norte de España
-        </p>
-
-        <a href="#inicio" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
-            Volver arriba ↑
-        </a>
-
-    </div>
-
-</footer>
+<?php require_once HTML_BLOQUES . '/footer.inc'; ?>
 
 <script src="./../../../script-playa.js"></script>
 
